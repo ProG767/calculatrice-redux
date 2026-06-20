@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e2e2ea;
+  font-family: sans-serif;
+}
+
+/* conteneur principal */
+.calculator {
+  width: 320px;
+  border-radius: 0px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+/* écran */
+.display {
+  background-color: #e3e5e9;
+  padding: 24px 20px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.display__previous {
+  color: #888;
+  font-size: 1rem;
+  min-height: 1.2rem;
+}
+
+.display__current {
+  color: #ffffff;
+  font-size: 2.4rem;
+  font-weight: 300;
+  word-break: break-all;
+}
+
+/* grille — 4 colonnes */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background-color: #f0eaea;
+}
+
+/* bouton de base */
+.btn {
+  padding: 22px;
+  font-size: 1.2rem;
+  border: none;
+  cursor: pointer;
+  background-color: #0f3460;
+  color: #ffffff;
+  transition: background-color 0.15s;
+}
+
+.btn:hover {
+  background-color: #1a4a7a;
+}
+
+/* opérations */
+.btn--operation {
+  background-color: #e94560;
+  color: white;
+}
+
+.btn--operation:hover {
+  background-color: #c73652;
+}
+
+/* égal */
+.btn--evaluate {
+  background-color: #e94560;
+  color: white;
+  grid-row: span 2;
+}
+
+.btn--evaluate:hover {
+  background-color: #c73652;
+}
+
+/* clear */
+.btn--clear {
+  background-color: #444;
+}
+
+.btn--clear:hover {
+  background-color: #555;
+}
